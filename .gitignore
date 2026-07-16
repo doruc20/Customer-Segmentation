@@ -1,9 +1,26 @@
-.venv/
+# Python
 __pycache__/
-.ipynb_checkpoints/
 *.pyc
-.DS_Store
+*.pyo
+*.pyd
 
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Data files
 data/raw/
 data/interim/
 data/processed/
+
+# Reports / exports
+*.html
+*.pdf
